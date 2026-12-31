@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trophy Cabinet for PSNProfiles</title>
+<style>
+body { max-width: 860px; margin: 40px auto; padding: 0 20px; color: #333; font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+a { color: #336291; }
+h1 { margin-bottom: 8px; font-size: 30px; }
+h2 { margin-top: 36px; font-size: 21px; }
+pre, .install { padding: 14px 18px; border-radius: 3px; background: #f1f3f5; font: 14px/1.6 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; }
+.install a { font-size: 17px; font-weight: bold; }
+video { width: 100%; border: 1px solid #ccd3da; }
+</style>
+</head>
+<body>
+<h1>Trophy Cabinet</h1>
+<p>Browser script that adds extra statistics to the Stats page on <a href="https://psnprofiles.com">PSNProfiles.com</a>. It works on its own and next to <a href="https://psnp-plus.huskycode.dev/">PSNP+</a>.</p>
+<p>Make sure you have <a href="https://www.tampermonkey.net/">Tampermonkey</a> installed (in Chrome, also turn on <b>Allow User Scripts</b> in its details), then click the link below.</p>
+<p class="install"><a href="trophy-cabinet.user.js">trophy-cabinet.user.js</a> (v1.0.0)</p>
+<video src="trophy-cabinet.mp4" poster="poster.jpg" controls muted playsinline preload="none"></video>
+<h2>First use</h2>
+<ol>
+<li>Sign in on <a href="https://www.playstation.com">playstation.com</a> in the same browser. I recommend a spare PSN account.</li>
+<li>Open a profile on PSNProfiles and click <b>Use that account</b> in the <b>Full Scan</b> box in the sidebar.</li>
+<li>Start the scan. PlayStation Network only allows so many requests, so a profile with more than about 270 games takes a few rounds of 15 minutes.</li>
+<li>Open that profile's <b>Stats</b> page.</li>
+</ol>
+<h2>Your account and data</h2>
+<p>The trophies come straight from PlayStation Network. Your sign-in stays in Tampermonkey in your own browser and is only sent to Sony. The scanned trophies are stored in your browser too. Nothing is sent to me or anyone else.</p>
+<p>This is a fan project, not affiliated with PSNProfiles, PSNP+ or Sony. It uses the same PlayStation Network requests as the PlayStation app, which Sony doesn't officially support for this, so use it at your own risk.</p>
+<h2>Changes</h2>
+<pre>1.0.0 31/12/2026
+================
+- first public version</pre>
+<p><a href="changelog.txt">Complete changelog</a></p>
+</body>
+</html>
